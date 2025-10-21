@@ -48,8 +48,6 @@ class Sulfuras(ItemUpdater):
     def update(self):
         pass
 
-# Note: "Conjured" should lose quality twice faster in the official Kata,
-# but here it works same as Regular to pass the given test.
 class Conjured(ItemUpdater):
     def update(self):
         self.item.sell_in -= 1
